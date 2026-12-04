@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tinglin1515-cmd.github.io/SHIYU/sitemap.xml
